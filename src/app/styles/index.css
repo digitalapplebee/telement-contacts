@@ -1,0 +1,77 @@
+:root {
+  font-family: 'IBM Plex Sans', 'Avenir Next', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+  --shell-width: 1240px;
+  --color-background: #09111d;
+  --color-background-alt: #0d1726;
+  --color-surface: rgba(13, 22, 36, 0.88);
+  --color-surface-strong: rgba(16, 27, 43, 0.96);
+  --color-surface-muted: rgba(255, 255, 255, 0.04);
+  --color-border: rgba(142, 170, 204, 0.18);
+  --color-border-strong: rgba(110, 201, 255, 0.3);
+  --color-text-primary: #f5f8fc;
+  --color-text-secondary: #9fb0c6;
+  --color-text-muted: #6f8199;
+  --color-accent: #73d7ff;
+  --color-accent-strong: #42bff2;
+  --color-success: #78f0be;
+  --color-warning: #ffc978;
+  --shadow-panel: 0 24px 80px rgba(4, 10, 19, 0.42);
+  --shadow-card: 0 18px 40px rgba(2, 8, 17, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(115, 215, 255, 0.2), transparent 24%),
+    radial-gradient(circle at top right, rgba(120, 240, 190, 0.12), transparent 28%),
+    linear-gradient(180deg, #09111d 0%, #0b1320 45%, #0d1524 100%);
+}
+
+body {
+  position: relative;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+  color: var(--color-text-primary);
+}
+
+body::before {
+  content: none;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 14% 12%, rgba(115, 215, 255, 0.16), transparent 20%),
+    radial-gradient(circle at 86% 10%, rgba(120, 240, 190, 0.1), transparent 24%),
+    radial-gradient(circle at 50% 100%, rgba(79, 120, 255, 0.08), transparent 32%);
+  pointer-events: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}

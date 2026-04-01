@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "email": "Sincere@april.biz",
+    "address": {
+      "city": "Gwenborough"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "email": "Shanna@melissa.tv",
+    "address": {
+      "city": "Wisokyburgh"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "email": "Nathan@yesenia.net",
+    "address": {
+      "city": "McKenziehaven"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Clementina DuBuque",
+    "email": "Rey.Padberg@karina.biz",
+    "address": {
+      "city": "Lebsackbury"
+    }
+  }
+]

@@ -1,0 +1,5 @@
+.page {
+  width: min(var(--shell-width), calc(100% - clamp(24px, 6vw, 48px)));
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 48px) 0 56px;
+}
